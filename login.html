@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>e-Lab Manager Login</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box{
+    width:360px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+    text-align:center;
+}
+
+.login-box h1{
+    color:#1e3c72;
+    margin-bottom:10px;
+}
+
+.login-box p{
+    color:gray;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#1e3c72;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#2a5298;
+}
+
+.show{
+    text-align:left;
+    margin:10px 0;
+    font-size:14px;
+}
+
+.error{
+    background:#ffdddd;
+    color:red;
+    padding:10px;
+    border-radius:6px;
+    margin-bottom:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>e-Lab Manager</h1>
+
+<p>Computer Laboratory Management System</p>
+
+<form method="POST">
+
+<input type="text"
+name="username"
+placeholder="Username"
+required>
+
+<input type="password"
+name="password"
+id="pass"
+placeholder="Password"
+required>
+
+<div class="show">
+<input type="checkbox" onclick="showPassword()">
+Show Password
+</div>
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+</div>
+
+<script>
+
+function showPassword(){
+
+var x=document.getElementById("pass");
+
+if(x.type==="password")
+{
+x.type="text";
+}
+else
+{
+x.type="password";
+}
+
+}
+
+</script>
+
+</body>
+</html>
+
